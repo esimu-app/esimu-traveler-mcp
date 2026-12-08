@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.esimu-app/esimu-traveler-mcp",
+  "title": "eSimu Travel eSIM",
+  "description": "Find, compare and price prepaid travel eSIM data plans for 200+ countries and multi-country trips",
+  "version": "1.0.0",
+  "websiteUrl": "https://esimu.app/mcp/docs",
+  "repository": {
+    "url": "https://github.com/esimu-app/esimu-traveler-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://esimu.app/mcp"
+    }
+  ]
+}
