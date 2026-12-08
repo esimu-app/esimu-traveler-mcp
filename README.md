@@ -1,3 +1,5 @@
+<a href="https://esimu.app/?utm_source=github&utm_medium=repo&utm_campaign=esimu-traveler-mcp"><img src=".github/assets/esimu-logo.webp" alt="eSimu" width="48" height="48"></a>
+
 # eSimu MCP server for travel eSIMs
 
 Let ChatGPT, Claude, Cursor or any MCP client find a travel eSIM for your trip: compare plans for a country, plan data for a trip through several countries, quote a price in your currency, show a plan's networks and check whether your phone supports eSIM.
