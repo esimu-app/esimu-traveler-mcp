@@ -25,9 +25,12 @@ Example: "I'm spending 5 days in France, 4 in Italy and 3 in Spain and need abou
 
 ## Connect
 
-**Claude (claude.ai or Claude Desktop):** add eSimu from the [Claude connector directory](https://claude.ai/directory/esimu-travel-esim), or go to Settings, Connectors, Add custom connector, and paste `https://esimu.app/mcp`.
+> [!TIP]
+> Travel eSIMs made incredibly easy. Compare plans for [200+ destinations](https://esimu.app/?utm_source=github&utm_medium=repo&utm_campaign=esimu-traveler-mcp), plan data for multi-country trips and get a price in your own currency. No account needed to connect, and your eSIM arrives by email right after checkout, ready before you land.
 
-**ChatGPT:** in developer mode, add a connector with the server URL `https://esimu.app/mcp` and no authentication.
+**Claude (claude.ai or Claude Desktop):** Settings, Connectors, Add custom connector, then paste `https://esimu.app/mcp`. No sign-in needed. You can also add eSimu in one click from the [Claude directory](https://claude.ai/directory/esimu-travel-esim).
+
+**ChatGPT:** add a custom connector (MCP) with the URL `https://esimu.app/mcp` and no authentication. Custom connectors may require developer mode, depending on your ChatGPT plan.
 
 **Claude Code:**
 
